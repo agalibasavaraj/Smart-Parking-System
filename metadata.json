@@ -1,0 +1,8 @@
+{
+  "name": "Smart Parking System",
+  "description": "A modern, responsive web application for finding, booking, and navigating to parking spots in a city. Features an interactive map, real-time availability, payment simulation in INR, and current location detection.",
+  "requestFramePermissions": [
+    "geolocation",
+    "camera"
+  ]
+}
